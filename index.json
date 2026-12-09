@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T17:27:20Z",
+  "generated_at": "2026-12-09T03:02:54Z",
   "min_client": "0.1.0",
   "backends": [
     {
       "id": "deepgram",
       "source": "github.com/jorge-menjivar/super-stt-deepgram",
-      "version": "0.2.1",
-      "tag": "v0.2.1",
+      "version": "0.3.0",
+      "tag": "v0.3.0",
       "name": "Deepgram",
       "description": "Cloud speech-to-text via the Deepgram API.",
       "license": "GPL-3.0-only",
@@ -27,6 +27,13 @@
           "supported_devices": [
             "none"
           ]
+        },
+        {
+          "name": "nova-3-realtime",
+          "provider": "",
+          "supported_devices": [
+            "none"
+          ]
         }
       ],
       "secrets": [
@@ -39,15 +46,15 @@
       "options": [],
       "assets": {
         "wasm": {
-          "url": "https://github.com/super-libre/super-voice-deepgram/releases/download/v0.2.1/deepgram.wasm",
-          "size": 281616,
-          "sha256": "2aed1952db92542ec66434448cc1cabaa1b6f27e81046e36b42f8043a67f8ee2"
+          "url": "https://github.com/super-libre/super-voice-deepgram/releases/download/v0.3.0/deepgram.wasm",
+          "size": 335053,
+          "sha256": "5357a4c1c356cad3dd61aafb1f954f8f108622d2f21e6bdc60bedcf3db61cea0"
         }
       },
       "manifest": {
-        "url": "https://github.com/super-libre/super-voice-deepgram/releases/download/v0.2.1/backend.toml",
-        "size": 2853,
-        "sha256": "207ba8fbf973962448aeeeda26182b3475290940af52d8c8989b176ba8a25e0d"
+        "url": "https://github.com/super-libre/super-voice-deepgram/releases/download/v0.3.0/backend.toml",
+        "size": 4548,
+        "sha256": "6d42af382a4cf06c9459d24b91ddeb8bc72903bde0c469194fc2dd792937524f"
       }
     },
     {
